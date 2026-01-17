@@ -1,0 +1,7 @@
+{
+  "name": "fintekmarAi",
+  "description": "A world-class Indian stock market analysis platform providing AI-driven technical and fundamental insights for NSE/BSE stocks, F&O, commodities, and currencies powered by fintekmarAi intelligence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
